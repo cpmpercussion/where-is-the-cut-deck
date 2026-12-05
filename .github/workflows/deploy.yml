@@ -1,0 +1,87 @@
+name: Build and deploy slides
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    # pandoc + a TeX Live install, so both the reveal.js HTML and the Beamer
+    # PDF can be built in CI. Alpine image -> apk + musl builds of tools.
+    container:
+      image: pandoc/latex:3.10-alpine
+      options: --user root
+
+    steps:
+      - name: Install Alpine dependencies
+        run: apk add --no-cache bash git make
+
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Mark workspace as git safe directory
+        run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
+      - name: Install LaTeX dependencies
+        run: |
+          tlmgr update --self
+          tlmgr install libertine \
+                  sourcecodepro \
+                  ly1 \
+                  sectsty \
+                  lastpage \
+                  hanging \
+                  beamer \
+                  beamertheme-metropolis \
+                  pgfopts \
+                  beamercolorthemeowl \
+                  noto \
+                  noto-emoji \
+                  noto-cjk
+
+      - name: Install Dart Sass
+        run: |
+          wget -O dart-sass.tar.gz https://github.com/sass/dart-sass/releases/download/1.89.2/dart-sass-1.89.2-linux-x64-musl.tar.gz
+          tar -xzf dart-sass.tar.gz -C /usr/local/
+          echo "/usr/local/dart-sass" >> $GITHUB_PATH
+          rm dart-sass.tar.gz
+          /usr/local/dart-sass/sass --version
+
+      - name: Build deck (reveal.js HTML + Beamer PDF)
+        run: make all
+
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          cp build/where-is-the-cut.html _site/index.html
+          cp build/reveal_dark.css _site/
+          cp -r build/img _site/img
+          [ -d build/video ] && cp -r build/video _site/video || true
+          cp build/where-is-the-cut.pdf _site/
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

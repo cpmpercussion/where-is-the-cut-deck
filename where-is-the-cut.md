@@ -1,0 +1,317 @@
+---
+title: "Where Is the Cut?"
+subtitle: "Material Agency in Intelligent Musical Instruments"
+author: Charles Patrick Martin, The Australian National University
+date: "ACMC 2026"
+# Loaded here (not via pandoc --include-in-header) because a command-line
+# header-includes overrides this metadata field, which would silently drop the
+# beamer-background.lua filter's preamble. The Makefile adds the deck dir to
+# TEXINPUTS so lualatex finds this file from pandoc's temp build dir.
+header-includes: |
+  \input{beamer-sanzo288.tex}
+title-slide-attributes:
+  data-background-image: img/recording-p3-5.jpg
+  data-background-size: cover
+  data-background-opacity: "0.5"
+---
+
+<!--
+SPIKE v0 (6 Dec 2026). 20-minute slot: budgeted as ~16 min talking + questions.
+Timing targets are in each section's first :::notes block.
+
+  0  Cold open + question            1:30
+  1  Intelligent instruments / IMPSY 4:00   (from the Opening the Design Space deck)
+  2  The dual feedback duet          5:00   (from Navigating Relational Agency)
+  3  Andromeda is Coming / Hyphae    2:30   (new documentation: TODO Charles)
+  4  Where is the cut?               3:00
+     Thanks / questions
+
+Slide text here is placeholder dot points lifted from the two source decks and
+the paper: Charles to rewrite. TODO markers show where media is still needed.
+-->
+
+## A gap opens in the texture {background-video="video/9-coconstructing.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.4}
+
+Two musicians, two intelligent instruments, one duet.
+
+- One of us heard **tight control**
+- The other heard **control relinquished**
+
+Same sound. Two stories.
+
+:::notes
+[0:00–1:00] Cold open, no instrument explanation yet. This is recording P4 from the dual feedback duet with Yichen Wang (Dec 2025).
+
+TODO: decide whether to play the P4 sparse passage here (unmuted clip) or hold it for the "one texture, two readings" slide. Current background is the muted 9-coconstructing clip from the NIME deck.
+:::
+
+## When an AI acts inside a musical instrument, how does agency move?
+
+- The boundary between "what I did" and "what the AI did" is **not fixed**
+- It slides, audibly, inside a single sound
+- Performers learn to sense it and steer it
+
+**Spoiler:** the cut moves!
+
+:::notes
+[1:00–1:30] The question and the ending, up front (as in the abstract). Roadmap in one breath: the instruments, the duet with Yichen, the duo with Alexander, then what it means.
+:::
+
+## Intelligent musical instruments {background-image="img/soundout2026-7.jpg" background-opacity=0.4}
+
+:::notes
+[1:30] Section 1, 4 minutes total. Everything here is compressed from the NIME 2026 "Opening the Design Space" talk.
+:::
+
+## An AI that generates actions independently of the musician
+
+:::::::::::::: {.columns}
+::: {.column width="45%"}
+
+- **IMPSY**: generative AI squeezed into a MIDI plug [@martin-opening-design-space:2026]
+- Makes **no sound**: listens to and speaks MIDI
+- Small recurrent network (MDRNN) [@Martin2019], trained on my own playing in under 30 minutes
+- **Small data** [@Vigliensoni:2022]: artists collect, curate, train, deploy
+
+:::
+::: {.column width="55%"}
+
+![](img/gen-ai-system-diagram-light-on-dark.png)
+
+:::
+::::::::::::::
+
+:::notes
+[1:30–2:30] Definition + platform on one slide. Includes Continuator and Voyager; excludes mapping-only systems like Wekinator. Raspberry Pi, 15 USD on a Zero 2 W. Since June 2026 also an AUv3 app and a browser version, same model file.
+:::
+
+## Two years, five instruments, 15 performances {background-video="video/5-intelligent-setup.mp4" background-video-loop="true" background-size="cover"}
+
+:::notes
+[2:30–3:30] Play ~40 s WITH SOUND. This is the Intelligent Setup (S-1 + QuNeo + IMPSY on a Pi) which becomes "Agentier" in the duet.
+
+Say over it: Volca → MicroFreak → S-1 → DAW → Setup; solo, duo and group free improvisation, 2024–2026; autobiographical design, tested at gigs.
+
+Alternative clip: video/2-intelligent-microfreak.mp4 (also copied into this repo).
+:::
+
+## The hand-over takes 0.1 seconds
+
+:::::::::::::: {.columns}
+::: {.column width="55%"}
+
+- Call-and-response: the AI plays when I stop, listens when I play
+- Switch-over at **0.1 s**: interleaving, not turn-taking
+- Not a separate "agent"; a **free-running process** I can guide but not fully control
+- Any ordinary playing gesture takes it back
+
+:::
+::: {.column width="45%"}
+![](img/impsy-s-1-square.jpg)
+:::
+::::::::::::::
+
+:::notes
+[3:30–4:30] The key interaction detail for the whole talk. Usual call-and-response hand-over is seconds; at 0.1 s the AI changes timbre between phrases and between notes. "Like a free-running oscillator, feedback system, or sequencer."
+:::
+
+## The model never changed. The instrument kept changing.
+
+:::::::::::::: {.columns}
+::: {.column width="50%"}
+
+- **One model**, trained once, carried through four instruments and two years
+- Re-mapping replaced retraining
+- Like a *trusted effects pedal* you get to know
+
+**So the growing agency is not in the weights.** It is in the configuration and the relationship.
+
+:::
+::: {.column width="50%"}
+![](img/s-1-midi-mapping-toml.jpg)
+:::
+::::::::::::::
+
+:::notes
+[4:30–5:30] The bridge from the design-space paper to the argument. In the NIME paper "didn't update the model" was a limitation; here it is the finding. The same file now runs on a Pi, an iPad and in a browser tab, so it can't be where the situated agency lives.
+:::
+
+## Two AIs, one sound {background-image="img/recording-p3-5.jpg" background-opacity=0.4}
+
+:::notes
+[5:30] Section 2, 5 minutes total. From "Navigating relational agency in AI feedback musicianship: a diffractive dialogue" (Wang and Martin, under review) and the NIME 2026 music paper 回溯.
+:::
+
+## 溯 (Sù) and Agentier
+
+![](img/dual-ai-setup.png){width=80%}
+
+- **溯** (Yichen Wang): RAVE audio model with audio and latent feedback
+- **Agentier** (me): S-1 + QuNeo + IMPSY, gestural feedback at 0.1 s
+- Five performances, Nov–Dec 2025: two concerts, three recordings, 87 minutes [@wang-relational-agency:2026; @wang-huisu-dual-feedback:2026]
+
+:::notes
+[5:30–6:30] Heterogeneous pair: audio AI on one side, gestural AI on the other. Feedback at three layers: inside each AI, between performer and instrument, between the two performers. Also performed at NIME 2026, London (26 June).
+
+Spare images in img/: su-system-diagram.png, su-system.jpg, agentier-system.jpg, smcclablive-p1.jpg, deathless-wonder.jpg.
+:::
+
+## Method: diffractive dialogue
+
+- Each of us wrote **reflections** on the recordings
+- Five recorded **dialogues**, reading each other's reflections through one another
+- Where we *differed* was the data [@meeting:barad2007; @morrison2024entangle]
+
+:::notes
+[6:30–7:00] Keep to 30 s. First-person, practice-based. 23,206 words, more than two hours of discussion, all on Zenodo.
+:::
+
+## Control is relational, and it reversed
+
+- "Control" meant **stability** to one of us and **divergence** to the other
+- Over five performances our positions **swapped**
+- The instruments did not change their behaviour
+
+:::notes
+[7:00–7:45] Results §1 of the paper.
+:::
+
+## One texture, two readings {background-image="img/recording-p3-5.jpg" background-opacity=0.3}
+
+The sparse moment in P4:
+
+- Charles: tight control over both instruments
+- Yichen: offloading agency, to be regained later
+
+> "texture is the substrate through which control can be enacted" [@wang-relational-agency:2026]
+
+:::notes
+[7:45–9:15] Centre of the talk. PLAY THE P4 SPARSE PASSAGE here (~30–40 s).
+
+TODO Charles: cut the clip from the P4 recording (Zenodo 10.5281/zenodo.19395011) into video/p4-sparse.mp4 and set it as this slide's background-video.
+:::
+
+## Keeping a co-agent alive: funnelling and injection
+
+- **Injection** (Yichen): a tap of noise to wake the RAVE feedback loop
+- **Funnelling** (me): constant input filling the RNN's history so it can't bolt
+- Opposite gestures, same job
+- No preset: each performance is worked into from scratch
+
+**Navigating agency** is the skill, and it is learned
+
+:::notes
+[9:15–10:30] Results §3–5 folded into one slide. We came in expecting leading vs responding and threw it out: agency is a spectrum from stable to deviating, and moving along it, on your own instrument and across the ensemble, grew over the five performances. "Not a property you can design in; worked for through practice."
+:::
+
+## Andromeda is Coming {background-image="img/ipad-perf-2.jpg" background-opacity=0.4}
+
+:::notes
+[10:30] Section 3, 2.5 minutes total. New material since both papers.
+
+TODO Charles: replace this background with a still or clip of the duo (SMCClablive #2, 3 June 2026, https://youtu.be/wXgTPHizt9E, or later performances).
+:::
+
+## Hyphae: two musicians, three IMPSY instruments
+
+- Duo with Alexander Hunter; album *Hyphae* (Collected Resonances, June 2026)
+- Each model small, trained on a few hours of **our own** improvisation
+- Me: iPad rig (IMPSY AUv3) **and** Agentier (Pi). Alexander: IMPSY on macOS driving Ableton Live
+- Same kind of model on both sides, where the duet with Yichen had two different ones
+
+:::notes
+[10:30–11:15] SMCClablive #2 (3 June 2026) was the first public performance with the AUv3 app.
+
+TODO Charles: add the further performances with dates and venues; a photo of the two setups on the right would help (make this a two-column slide).
+:::
+
+## TODO: Andromeda is Coming performance clip {background-color="#000"}
+
+:::notes
+[11:15–12:15] Play ~45–60 s WITH SOUND.
+
+TODO Charles: drop the clip in video/ as andromeda-clip.mp4 and change this slide's header to:
+
+## Andromeda is Coming {background-video="video/andromeda-clip.mp4" background-video-loop="true" background-size="cover"}
+
+H.264 mp4, 16:9, keep it under ~10 MB (it is committed and served from Pages).
+:::
+
+## More cuts in play
+
+- Three AI hand-offs running at once, in two bodies' worth of control
+- I navigate **two** cuts of my own, plus the duo's
+- Musician-to-musician interaction, mediated by two AIs
+- TODO: one observation from the later performances
+
+:::notes
+[12:15–13:00] What the Andromeda work adds to the argument beyond the Wang–Martin duet. No diffractive dialogue has been done on this material, so present it as documentation and observation, not analysed findings.
+:::
+
+## Where is the cut? {background-image="img/intelligent-daw-aum-dhg.jpg" background-opacity=0.4}
+
+:::notes
+[13:00] Section 4, 3 minutes total.
+:::
+
+## An apparatus that keeps re-performing the cut
+
+- Barad: an **agential cut** enacts the boundary between "subject" and "object" within a phenomenon [@meeting:barad2007]
+- In these instruments the cut is **mobile**: it slides continuously within one sonic phenomenon
+- It is audible, contestable, and worked for
+- The music is something neither party authored alone
+
+:::notes
+[13:00–14:15] Be precise about the seam: "agential cut" is Barad's term, via entanglement HCI [@entanglement:frauenberger2019]. "The cut slides continuously, in real time, audibly, within one phenomenon" is the extension offered here: a revision of what an apparatus is.
+:::
+
+## Tool or teammate? Both decide the cut in advance
+
+- AI as **tool**, AI as **teammate**: who does what is settled in the system design
+- These performances show the decision is not stable
+- And that instability is the generative part of playing together
+
+:::notes
+[14:15–15:00] The foil. Keep it short for a computer music audience, who mostly already distrust both frames.
+:::
+
+## Design for navigability, not transparency
+
+- Build systems whose cut can be **felt and steered**
+- Stateful, worked into, no preset
+- First-person musical practice is a way of knowing about human–AI collaboration that controlled studies cannot reach
+
+:::notes
+[15:00–16:00] Design stance + research stance, then back to the opening: two people, the same sound, two stories. Not a failure of communication; it is the phenomenon.
+:::
+
+## Thanks! {background-video="video/9-coconstructing.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.4}
+
+:::::::::::::: {.columns}
+::: {.column width="65%"}
+
+::: {.questions}
+**Questions?**
+
+- IMPSY: <https://charlesmartin.au/impsy>
+- Try it in a browser: <https://charlesmartin.au/impsy-web/>
+- *Hyphae*: <https://collectedresonances.bandcamp.com/album/hyphae>
+- Duet data: <https://doi.org/10.5281/zenodo.19395011>
+
+With Yichen Wang and Alexander Hunter.
+
+:::
+
+:::
+::: {.column width="35%"}
+
+![](img/qr-impsy.png){width="75%" style="display: block; margin: 0 auto;"}
+
+:::
+::::::::::::::
+
+:::notes
+TODO: if Hyphae is on the ACMC concert program, add the time and venue here (as the NIME deck did for 回溯).
+:::
+
+## References
