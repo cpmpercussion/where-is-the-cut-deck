@@ -3,7 +3,12 @@
 Source for the reveal.js slide deck for the ACMC 2026 talk *Where Is the Cut?
 Material Agency in Intelligent Musical Instruments* by Charles Patrick Martin
 (ANU). Australasian Computer Music Conference, University of Queensland,
-7–8 December 2026. 20-minute slot.
+7–8 December 2026.
+
+Tuesday 8 December, 11:00am, Papers 4 (Agency, Sound & Mechatronics), Seminar
+Room 460, Building 51. 20 minutes of talking; questions are a separate block
+at the end of the session. *Hyphae* is in Concert 2 the same day, 2:15pm,
+Nickson Room.
 
 The deck is `where-is-the-cut.md` (pandoc Markdown; `##` = slide, speaker
 notes in `:::notes`). Timing targets and TODOs are in the notes and in the

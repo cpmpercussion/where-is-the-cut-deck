@@ -16,15 +16,17 @@ title-slide-attributes:
 ---
 
 <!--
-SPIKE v0 (6 Dec 2026). 20-minute slot: budgeted as ~16 min talking + questions.
+SPIKE v0 (6 Dec 2026). Tue 8 Dec, 11:00am, Papers 4, Seminar Room 460 (Bldg 51).
+20 minutes of talking: questions are a separate block at the end of the session.
+Next paper starts 11:25.
 Timing targets are in each section's first :::notes block.
 
   0  Cold open + question            1:30
-  1  Intelligent instruments / IMPSY 4:00   (from the Opening the Design Space deck)
-  2  The dual feedback duet          5:00   (from Navigating Relational Agency)
-  3  Andromeda is Coming / Hyphae    2:30   (new documentation: TODO Charles)
-  4  Where is the cut?               3:00
-     Thanks / questions
+  1  Intelligent instruments / IMPSY 4:30   (from the Opening the Design Space deck)
+  2  The dual feedback duet          6:00   (from Navigating Relational Agency)
+  3  Andromeda is Coming / Hyphae    4:00   (new documentation: TODO Charles)
+  4  Where is the cut?               4:00
+     Thanks (questions come after the session's last paper)
 
 Slide text here is placeholder dot points lifted from the two source decks and
 the paper: Charles to rewrite. TODO markers show where media is still needed.
@@ -60,7 +62,7 @@ TODO: decide whether to play the P4 sparse passage here (unmuted clip) or hold i
 ## Intelligent musical instruments {background-image="img/soundout2026-7.jpg" background-opacity=0.4}
 
 :::notes
-[1:30] Section 1, 4 minutes total. Everything here is compressed from the NIME 2026 "Opening the Design Space" talk.
+[1:30] Section 1, 4.5 minutes total. Everything here is compressed from the NIME 2026 "Opening the Design Space" talk.
 :::
 
 ## An AI that generates actions independently of the musician
@@ -88,7 +90,7 @@ TODO: decide whether to play the P4 sparse passage here (unmuted clip) or hold i
 ## Two years, five instruments, 15 performances {background-video="video/5-intelligent-setup.mp4" background-video-loop="true" background-size="cover"}
 
 :::notes
-[2:30–3:30] Play ~40 s WITH SOUND. This is the Intelligent Setup (S-1 + QuNeo + IMPSY on a Pi) which becomes "Agentier" in the duet.
+[2:30–3:45] Play ~50 s WITH SOUND. This is the Intelligent Setup (S-1 + QuNeo + IMPSY on a Pi) which becomes "Agentier" in the duet.
 
 Say over it: Volca → MicroFreak → S-1 → DAW → Setup; solo, duo and group free improvisation, 2024–2026; autobiographical design, tested at gigs.
 
@@ -112,7 +114,7 @@ Alternative clip: video/2-intelligent-microfreak.mp4 (also copied into this repo
 ::::::::::::::
 
 :::notes
-[3:30–4:30] The key interaction detail for the whole talk. Usual call-and-response hand-over is seconds; at 0.1 s the AI changes timbre between phrases and between notes. "Like a free-running oscillator, feedback system, or sequencer."
+[3:45–4:45] The key interaction detail for the whole talk. Usual call-and-response hand-over is seconds; at 0.1 s the AI changes timbre between phrases and between notes. "Like a free-running oscillator, feedback system, or sequencer."
 :::
 
 ## The model never changed. The instrument kept changing.
@@ -133,13 +135,13 @@ Alternative clip: video/2-intelligent-microfreak.mp4 (also copied into this repo
 ::::::::::::::
 
 :::notes
-[4:30–5:30] The bridge from the design-space paper to the argument. In the NIME paper "didn't update the model" was a limitation; here it is the finding. The same file now runs on a Pi, an iPad and in a browser tab, so it can't be where the situated agency lives.
+[4:45–6:00] The bridge from the design-space paper to the argument. In the NIME paper "didn't update the model" was a limitation; here it is the finding. The same file now runs on a Pi, an iPad and in a browser tab, so it can't be where the situated agency lives.
 :::
 
 ## Two AIs, one sound {background-image="img/recording-p3-5.jpg" background-opacity=0.4}
 
 :::notes
-[5:30] Section 2, 5 minutes total. From "Navigating relational agency in AI feedback musicianship: a diffractive dialogue" (Wang and Martin, under review) and the NIME 2026 music paper 回溯.
+[6:00] Section 2, 6 minutes total. From "Navigating relational agency in AI feedback musicianship: a diffractive dialogue" (Wang and Martin, under review) and the NIME 2026 music paper 回溯.
 :::
 
 ## 溯 (Sù) and Agentier
@@ -151,7 +153,7 @@ Alternative clip: video/2-intelligent-microfreak.mp4 (also copied into this repo
 - Five performances, Nov–Dec 2025: two concerts, three recordings, 87 minutes [@wang-relational-agency:2026; @wang-huisu-dual-feedback:2026]
 
 :::notes
-[5:30–6:30] Heterogeneous pair: audio AI on one side, gestural AI on the other. Feedback at three layers: inside each AI, between performer and instrument, between the two performers. Also performed at NIME 2026, London (26 June).
+[6:00–7:00] Heterogeneous pair: audio AI on one side, gestural AI on the other. Feedback at three layers: inside each AI, between performer and instrument, between the two performers. Also performed at NIME 2026, London (26 June).
 
 Spare images in img/: su-system-diagram.png, su-system.jpg, agentier-system.jpg, smcclablive-p1.jpg, deathless-wonder.jpg.
 :::
@@ -163,7 +165,7 @@ Spare images in img/: su-system-diagram.png, su-system.jpg, agentier-system.jpg,
 - Where we *differed* was the data [@meeting:barad2007; @morrison2024entangle]
 
 :::notes
-[6:30–7:00] Keep to 30 s. First-person, practice-based. 23,206 words, more than two hours of discussion, all on Zenodo.
+[7:00–7:30] Keep to 30 s. First-person, practice-based. 23,206 words, more than two hours of discussion, all on Zenodo.
 :::
 
 ## Control is relational, and it reversed
@@ -173,7 +175,7 @@ Spare images in img/: su-system-diagram.png, su-system.jpg, agentier-system.jpg,
 - The instruments did not change their behaviour
 
 :::notes
-[7:00–7:45] Results §1 of the paper.
+[7:30–8:30] Results §1 of the paper.
 :::
 
 ## One texture, two readings {background-image="img/recording-p3-5.jpg" background-opacity=0.3}
@@ -186,7 +188,7 @@ The sparse moment in P4:
 > "texture is the substrate through which control can be enacted" [@wang-relational-agency:2026]
 
 :::notes
-[7:45–9:15] Centre of the talk. PLAY THE P4 SPARSE PASSAGE here (~30–40 s).
+[8:30–10:15] Centre of the talk. PLAY THE P4 SPARSE PASSAGE here (~45–60 s).
 
 TODO Charles: cut the clip from the P4 recording (Zenodo 10.5281/zenodo.19395011) into video/p4-sparse.mp4 and set it as this slide's background-video.
 :::
@@ -201,13 +203,13 @@ TODO Charles: cut the clip from the P4 recording (Zenodo 10.5281/zenodo.19395011
 **Navigating agency** is the skill, and it is learned
 
 :::notes
-[9:15–10:30] Results §3–5 folded into one slide. We came in expecting leading vs responding and threw it out: agency is a spectrum from stable to deviating, and moving along it, on your own instrument and across the ensemble, grew over the five performances. "Not a property you can design in; worked for through practice."
+[10:15–12:00] Results §3–5 folded into one slide. We came in expecting leading vs responding and threw it out: agency is a spectrum from stable to deviating, and moving along it, on your own instrument and across the ensemble, grew over the five performances. "Not a property you can design in; worked for through practice."
 :::
 
 ## Andromeda is Coming {background-image="img/ipad-perf-2.jpg" background-opacity=0.4}
 
 :::notes
-[10:30] Section 3, 2.5 minutes total. New material since both papers.
+[12:00] Section 3, 4 minutes total. New material since both papers.
 
 TODO Charles: replace this background with a still or clip of the duo (SMCClablive #2, 3 June 2026, https://youtu.be/wXgTPHizt9E, or later performances).
 :::
@@ -220,7 +222,7 @@ TODO Charles: replace this background with a still or clip of the duo (SMCClabli
 - Same kind of model on both sides, where the duet with Yichen had two different ones
 
 :::notes
-[10:30–11:15] SMCClablive #2 (3 June 2026) was the first public performance with the AUv3 app.
+[12:00–13:00] SMCClablive #2 (3 June 2026) was the first public performance with the AUv3 app.
 
 TODO Charles: add the further performances with dates and venues; a photo of the two setups on the right would help (make this a two-column slide).
 :::
@@ -228,7 +230,7 @@ TODO Charles: add the further performances with dates and venues; a photo of the
 ## TODO: Andromeda is Coming performance clip {background-color="#000"}
 
 :::notes
-[11:15–12:15] Play ~45–60 s WITH SOUND.
+[13:00–14:30] Play ~75–90 s WITH SOUND (room for a second clip from a later performance).
 
 TODO Charles: drop the clip in video/ as andromeda-clip.mp4 and change this slide's header to:
 
@@ -245,13 +247,13 @@ H.264 mp4, 16:9, keep it under ~10 MB (it is committed and served from Pages).
 - TODO: one observation from the later performances
 
 :::notes
-[12:15–13:00] What the Andromeda work adds to the argument beyond the Wang–Martin duet. No diffractive dialogue has been done on this material, so present it as documentation and observation, not analysed findings.
+[14:30–16:00] What the Andromeda work adds to the argument beyond the Wang–Martin duet. No diffractive dialogue has been done on this material, so present it as documentation and observation, not analysed findings.
 :::
 
 ## Where is the cut? {background-image="img/intelligent-daw-aum-dhg.jpg" background-opacity=0.4}
 
 :::notes
-[13:00] Section 4, 3 minutes total.
+[16:00] Section 4, 4 minutes total.
 :::
 
 ## An apparatus that keeps re-performing the cut
@@ -262,7 +264,7 @@ H.264 mp4, 16:9, keep it under ~10 MB (it is committed and served from Pages).
 - The music is something neither party authored alone
 
 :::notes
-[13:00–14:15] Be precise about the seam: "agential cut" is Barad's term, via entanglement HCI [@entanglement:frauenberger2019]. "The cut slides continuously, in real time, audibly, within one phenomenon" is the extension offered here: a revision of what an apparatus is.
+[16:00–17:30] Be precise about the seam: "agential cut" is Barad's term, via entanglement HCI [@entanglement:frauenberger2019]. "The cut slides continuously, in real time, audibly, within one phenomenon" is the extension offered here: a revision of what an apparatus is.
 :::
 
 ## Tool or teammate? Both decide the cut in advance
@@ -272,7 +274,7 @@ H.264 mp4, 16:9, keep it under ~10 MB (it is committed and served from Pages).
 - And that instability is the generative part of playing together
 
 :::notes
-[14:15–15:00] The foil. Keep it short for a computer music audience, who mostly already distrust both frames.
+[17:30–18:30] The foil. Keep it short for a computer music audience, who mostly already distrust both frames.
 :::
 
 ## Design for navigability, not transparency
@@ -282,7 +284,7 @@ H.264 mp4, 16:9, keep it under ~10 MB (it is committed and served from Pages).
 - First-person musical practice is a way of knowing about human–AI collaboration that controlled studies cannot reach
 
 :::notes
-[15:00–16:00] Design stance + research stance, then back to the opening: two people, the same sound, two stories. Not a failure of communication; it is the phenomenon.
+[18:30–20:00] Design stance + research stance, then back to the opening: two people, the same sound, two stories. Not a failure of communication; it is the phenomenon.
 :::
 
 ## Thanks! {background-video="video/9-coconstructing.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.4}
@@ -300,6 +302,8 @@ H.264 mp4, 16:9, keep it under ~10 MB (it is committed and served from Pages).
 
 With Yichen Wang and Alexander Hunter.
 
+**Performance:** today at 2:15pm, Concert 2, Nickson Room: *Hyphae*, with Alexander Hunter.
+
 :::
 
 :::
@@ -309,9 +313,5 @@ With Yichen Wang and Alexander Hunter.
 
 :::
 ::::::::::::::
-
-:::notes
-TODO: if Hyphae is on the ACMC concert program, add the time and venue here (as the NIME deck did for 回溯).
-:::
 
 ## References
