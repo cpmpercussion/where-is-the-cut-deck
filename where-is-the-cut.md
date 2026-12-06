@@ -50,10 +50,19 @@ TODO: decide whether to play the P4 sparse passage here (unmuted clip) or hold i
 ## When an AI acts inside a musical instrument, how does agency move?
 
 - The boundary between "what I did" and "what the AI did" is **not fixed**
-- It slides, audibly, inside a single sound
+- It moves perceptibly between leaning between performer and instrument
 - Performers learn to sense it and steer it
 
 **Spoiler:** the cut moves!
+
+<!-- problem here is making a claim without setting up the gap, who is out there saying that an agential cut is FIXED? -->
+
+<!-- I would like to be more candid at this point. This talk works through the main points and artistic practice of two recent papers (opening teh desing space and navigating agency, elaborates on the experience in another duo practice with Alexander Hunter that we will show today, and makes basically one extra point so far (it's a work in progress). The goal is to set up a richer (more interesting?) narrative of agency with AI musical instruments than only reflecting on existing human-human and human-instrument practice. 
+
+The overall argument is to examine my intelligent instrument practices through a material agency lens where the new practices seem to deliver something extra.
+What are the other touchpoints? I probably set up a practice a bit outside of current thrust of AI tools by not being prompt-based or engaging in collaboration in particular. The practice reflects more on feedback instruments than traditional human/human collaboration.
+The argument is that, like feedback instruments, the interactive scheme is something quite new which demands a different musicality.
+-->
 
 :::notes
 [1:00–1:30] The question and the ending, up front (as in the abstract). Roadmap in one breath: the instruments, the duet with Yichen, the duo with Alexander, then what it means.
@@ -97,15 +106,18 @@ Say over it: Volca → MicroFreak → S-1 → DAW → Setup; solo, duo and group
 Alternative clip: video/2-intelligent-microfreak.mp4 (also copied into this repo).
 :::
 
-## The hand-over takes 0.1 seconds
+## Fast interleaving as a new interaction technique 
 
 :::::::::::::: {.columns}
 ::: {.column width="55%"}
 
-- Call-and-response: the AI plays when I stop, listens when I play
+- Traditional call-and-response: the AI plays when I stop, listens when I play with a switchover of 2s.
+
+Key idea from Opening the Design Space:
+
 - Switch-over at **0.1 s**: interleaving, not turn-taking
 - Not a separate "agent"; a **free-running process** I can guide but not fully control
-- Any ordinary playing gesture takes it back
+- Any ordinary playing gesture takes over
 
 :::
 ::: {.column width="45%"}
@@ -117,12 +129,12 @@ Alternative clip: video/2-intelligent-microfreak.mp4 (also copied into this repo
 [3:45–4:45] The key interaction detail for the whole talk. Usual call-and-response hand-over is seconds; at 0.1 s the AI changes timbre between phrases and between notes. "Like a free-running oscillator, feedback system, or sequencer."
 :::
 
-## The model never changed. The instrument kept changing.
+## The instrument grew around the model
 
 :::::::::::::: {.columns}
 ::: {.column width="50%"}
 
-- **One model**, trained once, carried through four instruments and two years
+- **One model**, trained once, through four instruments and two years
 - Re-mapping replaced retraining
 - Like a *trusted effects pedal* you get to know
 
@@ -142,6 +154,8 @@ Alternative clip: video/2-intelligent-microfreak.mp4 (also copied into this repo
 
 :::notes
 [6:00] Section 2, 6 minutes total. From "Navigating relational agency in AI feedback musicianship: a diffractive dialogue" (Wang and Martin, under review) and the NIME 2026 music paper 回溯.
+
+NB: we can cite this paper as arXiv:2611.13555
 :::
 
 ## 溯 (Sù) and Agentier
