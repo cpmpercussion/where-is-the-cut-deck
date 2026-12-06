@@ -1,0 +1,15 @@
+{
+  // Rebuild the reveal.js deck on save (Run on Save extension).
+  "emeraldwalk.runonsave": {
+    "commands": [
+      {
+        "match": "(where-is-the-cut\\.md|references\\.bib|\\.scss)$",
+        "cmd": "make -C \"${workspaceFolder}\" html"
+      }
+    ]
+  },
+  // "Go Live" (Live Server extension) serves build/ so the deck opens at
+  // build/index.html, and reloads when the build finishes.
+  "liveServer.settings.root": "/build",
+  "liveServer.settings.wait": 500
+}

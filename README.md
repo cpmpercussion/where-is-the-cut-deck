@@ -21,7 +21,13 @@ make reveal    # reveal.js HTML deck -> build/where-is-the-cut.html
 make beamer    # Beamer PDF (needs lualatex + Noto fonts)
 make           # both
 make watch     # rebuild reveal on save (needs entr)
+make html      # reveal deck, plus a copy at build/index.html
 ```
+
+In VS Code (settings in `.vscode/`): saving the deck, `references.bib` or the
+SCSS runs `make html` (Run on Save extension), and **Go Live** (Live Server
+extension) serves `build/` so the deck opens at `index.html` and reloads after
+each build.
 
 Requires [pandoc](https://pandoc.org) and [Dart Sass](https://sass-lang.com).
 
