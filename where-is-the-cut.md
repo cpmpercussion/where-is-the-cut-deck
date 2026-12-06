@@ -178,14 +178,25 @@ Also from the Opening deck. iOS and macOS, on the App Store since June 2026.
 
 ## Demo: IMPSY in Chrome
 
-![](img/impsy-web-interface-2026.png){width=70%}
+:::::::::::::: {.columns}
+::: {.column width="62%"}
+
+![](img/impsy-web-chrome.png)
+
+:::
+::: {.column width="38%"}
+
+![](img/impsy-web-train.png)
 
 <https://charlesmartin.au/impsy-web/>
+
+:::
+::::::::::::::
 
 :::notes
 LIVE DEMO in Chrome: run a model, then train a new one in the browser.
 
-TODO Charles: the image is the June 2026 web interface screenshot from the Opening deck, as a fallback if the demo fails; replace with a current one. These three slides are extra to the 4:30 budgeted for this section.
+Screenshots are IMPSY Web v0.2.0, captured 6 Dec 2026 with the demo model running: a fallback if the demo fails. These three slides are extra to the 4:30 budgeted for this section.
 :::
 
 ## Two AIs, one sound {background-image="img/recording-p3-5.jpg" background-opacity=0.4}
