@@ -49,9 +49,9 @@ TODO: decide whether to play the P4 sparse passage here (unmuted clip) or hold i
 
 ## When an AI acts inside a musical instrument, how does agency move?
 
-- The boundary between "what I did" and "what the AI did" is **not fixed**
-- It moves perceptibly between leaning between performer and instrument
-- Performers learn to sense it and steer it
+- Most AI music tools **fix the boundary in the interface**: a prompt box, a generate button, a footswitch [@livinglooper:shepardson2025]
+- Stories of AI agency borrow from **human–human** playing (band-mate) or **human–instrument** playing (tool)
+- These instruments fit neither well: closer to **feedback instruments** [@feedback:magnusson2022; @kiefer2025feedbackmusicianship]
 
 **Spoiler:** the cut moves!
 
@@ -65,7 +65,21 @@ The argument is that, like feedback instruments, the interactive scheme is somet
 -->
 
 :::notes
+DISTILLED 6 Dec (placeholder dot points, Charles to rewrite). The gap is not that anyone says the cut is fixed. It is (a) that interfaces fix it materially, and (b) that the reference points for AI agency are borrowed from band-mates and tools. Feedback instruments are the third reference point.
+
 [1:00–1:30] The question and the ending, up front (as in the abstract). Roadmap in one breath: the instruments, the duet with Yichen, the duo with Alexander, then what it means.
+:::
+
+## This talk (a work in progress)
+
+- Two recent papers: *Opening the Design Space* and *Navigating Relational Agency*
+- A third practice: the duo with Alexander Hunter (playing today, 2:15pm)
+- One extra point: this way of playing **demands a different musicality**, and that might be a skill for working with AI beyond prompting
+
+:::notes
+The candid slide, from Charles's comment on the previous slide. Goal: a richer narrative of agency with AI instruments than reflecting only on human–human and human–instrument practice. The practice sits outside the current thrust of AI tools: not prompt-based, not framed as collaboration with a partner.
+
+Could replace the roadmap sentence on the previous slide; costs ~30 s if kept as its own slide.
 :::
 
 ## Intelligent musical instruments {background-image="img/soundout2026-7.jpg" background-opacity=0.4}
@@ -150,6 +164,30 @@ Key idea from Opening the Design Space:
 [4:45–6:00] The bridge from the design-space paper to the argument. In the NIME paper "didn't update the model" was a limitation; here it is the finding. The same file now runs on a Pi, an iPad and in a browser tab, so it can't be where the situated agency lives.
 :::
 
+## Make it an app! {background-video="video/7-impsy-ableton.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=1}
+
+:::notes
+Brought in from the end of the Opening the Design Space deck. IMPSY on macOS next to Ableton Live. Spare still: img/impsy-app-ableton.png.
+:::
+
+## IMPSY AUv3 {background-video="video/6-impsy-auv3.mp4" background-video-loop="true" background-size="cover"}
+
+:::notes
+Also from the Opening deck. iOS and macOS, on the App Store since June 2026.
+:::
+
+## Demo: IMPSY in Chrome
+
+![](img/impsy-web-interface-2026.png){width=70%}
+
+<https://charlesmartin.au/impsy-web/>
+
+:::notes
+LIVE DEMO in Chrome: run a model, then train a new one in the browser.
+
+TODO Charles: the image is the June 2026 web interface screenshot from the Opening deck, as a fallback if the demo fails; replace with a current one. These three slides are extra to the 4:30 budgeted for this section.
+:::
+
 ## Two AIs, one sound {background-image="img/recording-p3-5.jpg" background-opacity=0.4}
 
 :::notes
@@ -220,6 +258,8 @@ TODO Charles: cut the clip from the P4 recording (Zenodo 10.5281/zenodo.19395011
 
 :::notes
 [10:15–12:00] Results §3–5 folded into one slide. We came in expecting leading vs responding and threw it out: agency is a spectrum from stable to deviating, and moving along it, on your own instrument and across the ensemble, grew over the five performances. "Not a property you can design in; worked for through practice."
+
+Open question to say out loud: is the instrument a co-agent here, or not another thing at all? The paper's wording is "maintaining instrumental agency". It sometimes feels like another party and sometimes does not, and that is not settled. This sets up the tool/teammate slide.
 :::
 
 <!-- new discussion AiC -->
@@ -289,13 +329,33 @@ Pretty sure an agential cut is the boundary between subject and object, am I wro
 
 ## Tool or teammate? Both decide the cut in advance
 
-- AI as **tool**, AI as **teammate**: who does what is settled in the system design
-- These performances show the decision is not stable
-- And that instability is the generative part of playing together
+- **Teammate** [@seeber2020teammates]: the AI is another party you address
+- **Supertool** [@shneiderman2020hcai]: not another party, and reliable, controllable, clean
+- **These instruments**: not (stably) another party, and *not* clean: guided, never fully controlled
+- That instability is the generative part of playing together
 
 :::notes
-[17:30–18:30] The foil. Keep it short for a computer music audience, who mostly already distrust both frames. (Charles says: "how do you know?")
-I think we can lean on the literature here, tool is Shneiderman, teammate, any idea?
+[17:30–18:30] The foil, now three-way. Keep it short for a computer music audience, who mostly already distrust both frames. (Charles says: "how do you know?")
+
+- Shneiderman would agree with half of this: the AI does not have to be another thing. He argues against the teammate metaphor himself. Where we part: his supertools are meant to be predictable, and ours are not as "nice".
+- Older version of the same argument: direct manipulation vs interface agents, Shneiderman vs Maes, 1997 [check citation, not in references.bib]. These instruments are a third answer: direct manipulation of something with its own momentum.
+- Prompting puts the cut at the Enter key. Inline code completion is closer (no prompt) but still parks the cut at the Tab key: code persists, so a suggestion can wait and be reviewed. Music just exists and then moves on, so there is nowhere to put a gate.
+- "Material agency" is the name for a non-other that pushes back: Pickering's dance of agency [check citation, not in references.bib].
+:::
+
+## A different musicality: a skill for post-prompting AI?
+
+- Not specifying, not evaluating: **staying inside the process** while an AI is in it too
+- Working into a state, keeping it alive, sensing the cut and steering it
+- I never stop playing: the AI is only heard through my playing
+- So why would I lose my humanity because AI exists?
+
+:::notes
+The one extra point (work in progress). Prompt-based AI asks for two skills, specifying and evaluating, and that is where the "anti-human" argument bites: the person stops making. Here the person never stops, and the model is trained on my own playing. Feedback instruments are the precedent for a scheme that demands a new musicality.
+
+Scope it honestly: music has no correctness criterion, so unpredictability is a value. The claim is about exploratory, creative work, not all work with AI.
+
+Timing: this is a new slide in a 4:00 section. Fold the next slide into its last 30 s if short.
 :::
 
 ## Design for navigability, not transparency
