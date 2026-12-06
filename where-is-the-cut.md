@@ -158,6 +158,8 @@ Key idea from Opening the Design Space:
 NB: we can cite this paper as arXiv:2611.13555
 :::
 
+<!-- the navigating agency part. -->
+
 ## 溯 (Sù) and Agentier
 
 ![](img/dual-ai-setup.png){width=80%}
@@ -220,6 +222,8 @@ TODO Charles: cut the clip from the P4 recording (Zenodo 10.5281/zenodo.19395011
 [10:15–12:00] Results §3–5 folded into one slide. We came in expecting leading vs responding and threw it out: agency is a spectrum from stable to deviating, and moving along it, on your own instrument and across the ensemble, grew over the five performances. "Not a property you can design in; worked for through practice."
 :::
 
+<!-- new discussion AiC -->
+
 ## Andromeda is Coming {background-image="img/ipad-perf-2.jpg" background-opacity=0.4}
 
 :::notes
@@ -239,6 +243,7 @@ TODO Charles: replace this background with a still or clip of the duo (SMCClabli
 [12:00–13:00] SMCClablive #2 (3 June 2026) was the first public performance with the AUv3 app.
 
 TODO Charles: add the further performances with dates and venues; a photo of the two setups on the right would help (make this a two-column slide).
+Also: I have a new shorter Hyphae practice performance video from 19 Nov (on Desktop)
 :::
 
 ## TODO: Andromeda is Coming performance clip {background-color="#000"}
@@ -273,12 +278,13 @@ H.264 mp4, 16:9, keep it under ~10 MB (it is committed and served from Pages).
 ## An apparatus that keeps re-performing the cut
 
 - Barad: an **agential cut** enacts the boundary between "subject" and "object" within a phenomenon [@meeting:barad2007]
-- In these instruments the cut is **mobile**: it slides continuously within one sonic phenomenon
+- In these instruments the cut is **mobile** sliding continuously within one phenomenon
 - It is audible, contestable, and worked for
-- The music is something neither party authored alone
+- The music relies on that contestation to be interesting
 
 :::notes
 [16:00–17:30] Be precise about the seam: "agential cut" is Barad's term, via entanglement HCI [@entanglement:frauenberger2019]. "The cut slides continuously, in real time, audibly, within one phenomenon" is the extension offered here: a revision of what an apparatus is.
+Pretty sure an agential cut is the boundary between subject and object, am I wrong?
 :::
 
 ## Tool or teammate? Both decide the cut in advance
@@ -288,7 +294,8 @@ H.264 mp4, 16:9, keep it under ~10 MB (it is committed and served from Pages).
 - And that instability is the generative part of playing together
 
 :::notes
-[17:30–18:30] The foil. Keep it short for a computer music audience, who mostly already distrust both frames.
+[17:30–18:30] The foil. Keep it short for a computer music audience, who mostly already distrust both frames. (Charles says: "how do you know?")
+I think we can lean on the literature here, tool is Shneiderman, teammate, any idea?
 :::
 
 ## Design for navigability, not transparency
