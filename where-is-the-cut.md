@@ -292,7 +292,7 @@ Background: overhead still from SMCClablive #2 (3 June 2026). Alternatives: img/
 
 Model is the same on both sides, but embedded in different setups (AUM vs Ableton) and an existing creative practice.
 
-Instruments support long form improvisation and recording.
+Instruments we could play without AI; the AI adds agentic navigation on top.
 
 :::
 ::: {.column width="45%"}
