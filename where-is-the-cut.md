@@ -275,41 +275,49 @@ Open question to say out loud: is the instrument a co-agent here, or not another
 
 <!-- new discussion AiC -->
 
-## Andromeda is Coming {background-image="img/ipad-perf-2.jpg" background-opacity=0.4}
+## Andromeda is Coming {background-image="img/hyphae-0603-1.jpg" background-size="cover" background-opacity=0.6}
 
 :::notes
 [12:00] Section 3, 4 minutes total. New material since both papers.
 
-TODO Charles: replace this background with a still or clip of the duo (SMCClablive #2, 3 June 2026, https://youtu.be/wXgTPHizt9E, or later performances).
+Background: overhead still from SMCClablive #2 (3 June 2026). Alternatives: img/hyphae-0603-2.jpg (gold sun), img/hyphae-0603-3.jpg (purple), or the old img/ipad-perf-2.jpg.
 :::
 
 ## Hyphae: two musicians, three IMPSY instruments
+
+:::::::::::::: {.columns}
+::: {.column width="55%"}
 
 - Duo with Alexander Hunter; album *Hyphae* (Collected Resonances, June 2026)
 - Each model small, trained on a few hours of **our own** improvisation
 - Me: iPad rig (IMPSY AUv3) **and** Agentier (Pi). Alexander: IMPSY on macOS driving Ableton Live
 - Same kind of model on both sides, where the duet with Yichen had two different ones
 
+:::
+::: {.column width="45%"}
+![](img/hyphae-1119-1.jpg)
+:::
+::::::::::::::
+
 :::notes
 [12:00–13:00] SMCClablive #2 (3 June 2026) was the first public performance with the AUv3 app.
 
-TODO Charles: add the further performances with dates and venues; a photo of the two setups on the right would help (make this a two-column slide).
-Also: I have a new shorter Hyphae practice performance video from 19 Nov (on Desktop)
+TODO Charles: add the further performances with dates and venues.
+Photo: practice session, 19 Nov 2026 (both setups visible).
 :::
 
-## TODO: Andromeda is Coming performance clip {background-color="#000"}
+## {background-video="video/10-hyphae-0603-excerpt-3.mp4" background-size="cover" background-color="#000"}
 
 :::notes
-[13:00–14:30] Play ~75–90 s WITH SOUND (room for a second clip from a later performance).
+[13:00–14:30] Plays WITH SOUND, not looped: SMCClablive #2, 3 June 2026, 72 s excerpt (overhead, projected sun).
 
-TODO Charles: drop the clip in video/ as andromeda-clip.mp4 and change this slide's header to:
-
-## Andromeda is Coming {background-video="video/andromeda-clip.mp4" background-video-loop="true" background-size="cover"}
-
-H.264 mp4, 16:9, keep it under ~10 MB (it is committed and served from Pages).
+Other clips in video/ (720p H.264, compressed from ~/Desktop/hyphae):
+- 10-hyphae-0603-excerpt-1.mp4 (30 s, purple sun), -2.mp4 (38 s, gold sun)
+- 10-hyphae-1119-excerpt-1.mp4 (31 s, practice 19 Nov, overhead), -2.mp4 (39 s, practice 19 Nov, wide)
+A second clip from 19 Nov would show the later playing.
 :::
 
-## More cuts in play
+## More cuts in play {background-video="video/10-hyphae-1119-excerpt-2.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.25}
 
 - Three AI hand-offs running at once, in two bodies' worth of control
 - I navigate **two** cuts of my own, plus the duo's
