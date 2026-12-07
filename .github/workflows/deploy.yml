@@ -29,7 +29,7 @@ jobs:
 
     steps:
       - name: Install Alpine dependencies
-        run: apk add --no-cache bash git make
+        run: apk add --no-cache bash git make font-noto-cjk fontconfig
 
       - name: Checkout
         uses: actions/checkout@v4
@@ -51,8 +51,7 @@ jobs:
                   pgfopts \
                   beamercolorthemeowl \
                   noto \
-                  noto-emoji \
-                  noto-cjk
+                  noto-emoji
 
       - name: Install Dart Sass
         run: |
