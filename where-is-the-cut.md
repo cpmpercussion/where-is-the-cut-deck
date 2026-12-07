@@ -32,7 +32,7 @@ Slide text here is placeholder dot points lifted from the two source decks and
 the paper: Charles to rewrite. TODO markers show where media is still needed.
 -->
 
-## A gap opens in the texture {background-video="video/9-coconstructing.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.4}
+<!-- ## A gap opens in the texture {background-video="video/9-coconstructing.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.4}
 
 Two musicians, two intelligent instruments, one duet.
 
@@ -45,15 +45,17 @@ Same sound. Two stories.
 [0:00–1:00] Cold open, no instrument explanation yet. This is recording P4 from the dual feedback duet with Yichen Wang (Dec 2025).
 
 TODO: decide whether to play the P4 sparse passage here (unmuted clip) or hold it for the "one texture, two readings" slide. Current background is the muted 9-coconstructing clip from the NIME deck.
-:::
+::: -->
 
-## When an AI acts inside a musical instrument, how does agency move?
+## What is the boundary between performer and instrument? {background-video="video/9-coconstructing.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.4}
 
-- Most AI music tools **fix the boundary in the interface**: a prompt box, a generate button, a footswitch [@livinglooper:shepardson2025]
-- Stories of AI agency borrow from **human–human** playing (band-mate) or **human–instrument** playing (tool)
-- These instruments fit neither well: closer to **feedback instruments** [@feedback:magnusson2022; @kiefer2025feedbackmusicianship]
+Most AI music tools **fix the boundary in the interface**: a prompt box, a generate button, a footswitch [e.g., @livinglooper:shepardson2025]
 
-**Spoiler:** the cut moves!
+Narratives of AI agency borrow from **human–human** playing (band-mate) or **human–instrument** playing (tool)
+
+Our AI instruments seem closer to **feedback instruments** [@feedback:magnusson2022; @kiefer2025feedbackmusicianship]
+
+The claim of this paper: the boundary _moves_!
 
 <!-- problem here is making a claim without setting up the gap, who is out there saying that an agential cut is FIXED? -->
 
@@ -70,11 +72,15 @@ DISTILLED 6 Dec (placeholder dot points, Charles to rewrite). The gap is not tha
 [1:00–1:30] The question and the ending, up front (as in the abstract). Roadmap in one breath: the instruments, the duet with Yichen, the duo with Alexander, then what it means.
 :::
 
-## This talk (a work in progress)
+## Finding a musicality of intelligent instruments
 
-- Two recent papers: *Opening the Design Space* and *Navigating Relational Agency*
-- A third practice: the duo with Alexander Hunter (playing today, 2:15pm)
-- One extra point: this way of playing **demands a different musicality**, and that might be a skill for working with AI beyond prompting
+First-person artistic research drawing on recent work:
+
+- *Opening the Design Space* ([NIME 2026](https://nime.org/proceedings/2026/nime2026_16.html))
+- *Navigating Relational Agency* ([ArXiv:2611.13555](https://arxiv.org/html/2611.13555v1) _under review_)
+- Andromeda is Coming duo _Hyphae_ with Alexander Hunter (playing today, 2:15pm)
+
+this way of playing **demands a different musicality**, and that might be a skill for working with AI beyond prompting
 
 :::notes
 The candid slide, from Charles's comment on the previous slide. Goal: a richer narrative of agency with AI instruments than reflecting only on human–human and human–instrument practice. The practice sits outside the current thrust of AI tools: not prompt-based, not framed as collaboration with a partner.
@@ -84,19 +90,23 @@ Could replace the roadmap sentence on the previous slide; costs ~30 s if kept as
 
 ## Intelligent musical instruments {background-image="img/soundout2026-7.jpg" background-opacity=0.4}
 
+instruments where an AI system **generates actions independently** of the musician's actions
+
 :::notes
 [1:30] Section 1, 4.5 minutes total. Everything here is compressed from the NIME 2026 "Opening the Design Space" talk.
 :::
 
-## An AI that generates actions independently of the musician
+## IMPSY: a platform for intelligent musical instruments
 
 :::::::::::::: {.columns}
 ::: {.column width="45%"}
 
 - **IMPSY**: generative AI squeezed into a MIDI plug [@martin-opening-design-space:2026]
-- Makes **no sound**: listens to and speaks MIDI
+- **No sound**: listens to and speaks MIDI (and OSC and Serial)
 - Small recurrent network (MDRNN) [@Martin2019], trained on my own playing in under 30 minutes
 - **Small data** [@Vigliensoni:2022]: artists collect, curate, train, deploy
+
+(try it - [charlesmartin.au/impsy](https://charlesmartin.au/impsy))
 
 :::
 ::: {.column width="55%"}
@@ -125,7 +135,7 @@ Alternative clip: video/2-intelligent-microfreak.mp4 (also copied into this repo
 :::::::::::::: {.columns}
 ::: {.column width="55%"}
 
-- Traditional call-and-response: the AI plays when I stop, listens when I play with a switchover of 2s.
+Traditional call-and-response: the AI plays when I stop, listens when I play with a switchover of 2s.
 
 Key idea from Opening the Design Space:
 
@@ -148,11 +158,13 @@ Key idea from Opening the Design Space:
 :::::::::::::: {.columns}
 ::: {.column width="50%"}
 
-- **One model**, trained once, through four instruments and two years
+- **One trained model**, through multiple instruments and two years
 - Re-mapping replaced retraining
 - Like a *trusted effects pedal* you get to know
 
-**So the growing agency is not in the weights.** It is in the configuration and the relationship.
+**So the developing agency is not in the weights.** 
+
+It is in the configuration and the relationship.
 
 :::
 ::: {.column width="50%"}
@@ -176,7 +188,7 @@ Brought in from the end of the Opening the Design Space deck. IMPSY on macOS nex
 Also from the Opening deck. iOS and macOS, on the App Store since June 2026.
 :::
 
-## Demo: IMPSY in Chrome
+## IMPSY in Chrome
 
 :::::::::::::: {.columns}
 ::: {.column width="62%"}
@@ -195,35 +207,32 @@ Also from the Opening deck. iOS and macOS, on the App Store since June 2026.
 
 :::notes
 LIVE DEMO in Chrome: run a model, then train a new one in the browser.
+Charles: not doing a demo here today, but happy to show people after.
 
 Screenshots are IMPSY Web v0.2.0, captured 6 Dec 2026 with the demo model running: a fallback if the demo fails. These three slides are extra to the 4:30 budgeted for this section.
 :::
 
-## Two AIs, one sound {background-image="img/recording-p3-5.jpg" background-opacity=0.4}
+## A tale of two AIs: 溯 (Sù) and Agentier {background-image="img/recording-p3-5.jpg" background-opacity=0.4}
+
+**溯** (Yichen Wang): RAVE audio model with audio and latent feedback
+
+**Agentier** (me): S-1 + QuNeo + IMPSY, gestural feedback at 0.1 s
+
+Five performances, Nov–Dec 2025: two concerts, three recordings, 87 minutes [@wang-relational-agency:2026; @wang-huisu-dual-feedback:2026]
+
+Method: diffractive discussion to find where we *differed* [@meeting:barad2007; @morrison2024entangle]
 
 :::notes
 [6:00] Section 2, 6 minutes total. From "Navigating relational agency in AI feedback musicianship: a diffractive dialogue" (Wang and Martin, under review) and the NIME 2026 music paper 回溯.
 
 NB: we can cite this paper as arXiv:2611.13555
-:::
 
-<!-- the navigating agency part. -->
-
-## 溯 (Sù) and Agentier
-
-![](img/dual-ai-setup.png){width=80%}
-
-- **溯** (Yichen Wang): RAVE audio model with audio and latent feedback
-- **Agentier** (me): S-1 + QuNeo + IMPSY, gestural feedback at 0.1 s
-- Five performances, Nov–Dec 2025: two concerts, three recordings, 87 minutes [@wang-relational-agency:2026; @wang-huisu-dual-feedback:2026]
-
-:::notes
 [6:00–7:00] Heterogeneous pair: audio AI on one side, gestural AI on the other. Feedback at three layers: inside each AI, between performer and instrument, between the two performers. Also performed at NIME 2026, London (26 June).
 
 Spare images in img/: su-system-diagram.png, su-system.jpg, agentier-system.jpg, smcclablive-p1.jpg, deathless-wonder.jpg.
 :::
 
-## Method: diffractive dialogue
+<!-- ## Method: diffractive dialogue
 
 - Each of us wrote **reflections** on the recordings
 - Five recorded **dialogues**, reading each other's reflections through one another
@@ -231,9 +240,9 @@ Spare images in img/: su-system-diagram.png, su-system.jpg, agentier-system.jpg,
 
 :::notes
 [7:00–7:30] Keep to 30 s. First-person, practice-based. 23,206 words, more than two hours of discussion, all on Zenodo.
-:::
+::: -->
 
-## Control is relational, and it reversed
+## Control is relational
 
 - "Control" meant **stability** to one of us and **divergence** to the other
 - Over five performances our positions **swapped**
@@ -243,14 +252,14 @@ Spare images in img/: su-system-diagram.png, su-system.jpg, agentier-system.jpg,
 [7:30–8:30] Results §1 of the paper.
 :::
 
-## One texture, two readings {background-image="img/recording-p3-5.jpg" background-opacity=0.3}
+## Multiple readings of one texture {background-image="img/recording-p3-5.jpg" background-opacity=0.3}
 
-The sparse moment in P4:
+One one moment of sparse texture:
 
 - Charles: tight control over both instruments
 - Yichen: offloading agency, to be regained later
 
-> "texture is the substrate through which control can be enacted" [@wang-relational-agency:2026]
+"texture is the substrate through which control can be enacted" [@wang-relational-agency:2026]
 
 :::notes
 [8:30–10:15] Centre of the talk. PLAY THE P4 SPARSE PASSAGE here (~45–60 s).
@@ -258,14 +267,14 @@ The sparse moment in P4:
 TODO Charles: cut the clip from the P4 recording (Zenodo 10.5281/zenodo.19395011) into video/p4-sparse.mp4 and set it as this slide's background-video.
 :::
 
-## Keeping a co-agent alive: funnelling and injection
+## Cultivating a co-agent means navigating agency
 
 - **Injection** (Yichen): a tap of noise to wake the RAVE feedback loop
-- **Funnelling** (me): constant input filling the RNN's history so it can't bolt
-- Opposite gestures, same job
-- No preset: each performance is worked into from scratch
+- **Funnelling** (me): constant input filling the RNN's state to keep it steady
+- Different approaches to a similar task.
+- No presets: each performance is worked out from scratch
 
-**Navigating agency** is the skill, and it is learned
+**Navigating agency** is a learnable skill
 
 :::notes
 [10:15–12:00] Results §3–5 folded into one slide. We came in expecting leading vs responding and threw it out: agency is a spectrum from stable to deviating, and moving along it, on your own instrument and across the ensemble, grew over the five performances. "Not a property you can design in; worked for through practice."
@@ -283,19 +292,24 @@ Open question to say out loud: is the instrument a co-agent here, or not another
 Background: overhead still from SMCClablive #2 (3 June 2026). Alternatives: img/hyphae-0603-2.jpg (gold sun), img/hyphae-0603-3.jpg (purple), or the old img/ipad-perf-2.jpg.
 :::
 
-## Hyphae: two musicians, three IMPSY instruments
+## Hyphae: two musicians with IMPSY instruments
 
 :::::::::::::: {.columns}
 ::: {.column width="55%"}
 
-- Duo with Alexander Hunter; album *Hyphae* (Collected Resonances, June 2026)
-- Each model small, trained on a few hours of **our own** improvisation
-- Me: iPad rig (IMPSY AUv3) **and** Agentier (Pi). Alexander: IMPSY on macOS driving Ableton Live
-- Same kind of model on both sides, where the duet with Yichen had two different ones
+- Duo with Alexander Hunter (since 2015); album *Hyphae* (Collected Resonances, June 2026)
+- Me: iPad rig (IMPSY AUv3) (and sometimes Agentier). 
+- Alexander: IMPSY on macOS driving Ableton Live
+
+<!-- Same kind of model on both sides, where the duet with Yichen had different kinds of AI. -->
+
+Model is the same on both sides, but embedded in different setups (AUM vs Ableton) and an existing creative practice.
+
+Instruments support long form improvisation and recording.
 
 :::
 ::: {.column width="45%"}
-![](img/hyphae-1119-1.jpg)
+![](img/hyphae-1119-1-tall.jpg)
 :::
 ::::::::::::::
 
@@ -317,7 +331,7 @@ Other clips in video/ (720p H.264, compressed from ~/Desktop/hyphae):
 A second clip from 19 Nov would show the later playing.
 :::
 
-## More cuts in play {background-video="video/10-hyphae-1119-excerpt-2.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.25}
+<!-- ## More cuts in play {background-video="video/10-hyphae-1119-excerpt-2.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.25}
 
 - Three AI hand-offs running at once, in two bodies' worth of control
 - I navigate **two** cuts of my own, plus the duo's
@@ -326,32 +340,32 @@ A second clip from 19 Nov would show the later playing.
 
 :::notes
 [14:30–16:00] What the Andromeda work adds to the argument beyond the Wang–Martin duet. No diffractive dialogue has been done on this material, so present it as documentation and observation, not analysed findings.
-:::
+::: -->
 
 ## Where is the cut? {background-image="img/intelligent-daw-aum-dhg.jpg" background-opacity=0.4}
 
+Which is doing the playing and which is being played? How is that boundary drawn?
+
+- Karen Barad's agential realism speaks of an **agential cut** at the boundary between "subject" and "object" within a phenomenon [@meeting:barad2007]
+- In these instruments the cut is **mobile**, sliding continuously within one phenomenon
+- (I argue) that the cut is audible, contestable and worked for in intelligent musical instrument performances
+
+The music relies on that contest to be interesting!
+
 :::notes
 [16:00] Section 4, 4 minutes total.
-:::
-
-## An apparatus that keeps re-performing the cut
-
-- Barad: an **agential cut** enacts the boundary between "subject" and "object" within a phenomenon [@meeting:barad2007]
-- In these instruments the cut is **mobile** sliding continuously within one phenomenon
-- It is audible, contestable, and worked for
-- The music relies on that contestation to be interesting
-
-:::notes
 [16:00–17:30] Be precise about the seam: "agential cut" is Barad's term, via entanglement HCI [@entanglement:frauenberger2019]. "The cut slides continuously, in real time, audibly, within one phenomenon" is the extension offered here: a revision of what an apparatus is.
 Pretty sure an agential cut is the boundary between subject and object, am I wrong?
 :::
 
-## Tool or teammate? Both decide the cut in advance
+## Other potential frames for AI in instruments
+
+There's no shortage of frameworks for human-AI collaboration (in HCI), but I don't like them!
 
 - **Teammate** [@seeber2020teammates]: the AI is another party you address
 - **Supertool** [@shneiderman2020hcai]: not another party, and reliable, controllable, clean
-- **These instruments**: not (stably) another party, and *not* clean: guided, never fully controlled
-- That instability is the generative part of playing together
+
+**These instruments**: not (stably) another party, and *not* clean. Guided, never fully controlled.
 
 :::notes
 [17:30–18:30] The foil, now three-way. Keep it short for a computer music audience, who mostly already distrust both frames. (Charles says: "how do you know?")
@@ -364,10 +378,11 @@ Pretty sure an agential cut is the boundary between subject and object, am I wro
 
 ## A different musicality: a skill for post-prompting AI?
 
-- Not specifying, not evaluating: **staying inside the process** while an AI is in it too
-- Working into a state, keeping it alive, sensing the cut and steering it
+- Not specifying, not evaluating: **working inside the process** with an AI in there too
+- Working into a state, cultivating it, sensing the cut, steering it
 - I never stop playing: the AI is only heard through my playing
-- So why would I lose my humanity because AI exists?
+
+So why would I lose my humanity because AI exists?
 
 :::notes
 The one extra point (work in progress). Prompt-based AI asks for two skills, specifying and evaluating, and that is where the "anti-human" argument bites: the person stops making. Here the person never stops, and the model is trained on my own playing. Feedback instruments are the precedent for a scheme that demands a new musicality.
@@ -381,7 +396,8 @@ Timing: this is a new slide in a 4:00 section. Fold the next slide into its last
 
 - Build systems whose cut can be **felt and steered**
 - Stateful, worked into, no preset
-- First-person musical practice is a way of knowing about human–AI collaboration that controlled studies cannot reach
+
+First-person musical practice is a way of knowing about human–AI collaboration that controlled studies cannot reach
 
 :::notes
 [18:30–20:00] Design stance + research stance, then back to the opening: two people, the same sound, two stories. Not a failure of communication; it is the phenomenon.
