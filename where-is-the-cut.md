@@ -116,14 +116,14 @@ Could replace the roadmap sentence on the previous slide; costs ~30 s if kept as
 [1:30–2:30] Definition + platform on one slide. Includes Continuator and Voyager; excludes mapping-only systems like Wekinator. Raspberry Pi, 15 USD on a Zero 2 W. Since June 2026 also an AUv3 app and a browser version, same model file.
 :::
 
-## Two years, five instruments, 15 performances {background-video="video/5-intelligent-setup.mp4" background-video-loop="true" background-size="cover"}
+## Two years, five instruments, 15 performances {background-video="video/2-intelligent-microfreak.mp4" background-video-loop="true" background-size="cover"}
 
 :::notes
-[2:30–3:45] Play ~50 s WITH SOUND. This is the Intelligent Setup (S-1 + QuNeo + IMPSY on a Pi) which becomes "Agentier" in the duet.
+[2:30–3:45] Plays WITH SOUND: the Intelligent MicroFreak (24 s clip, loops).
 
 Say over it: Volca → MicroFreak → S-1 → DAW → Setup; solo, duo and group free improvisation, 2024–2026; autobiographical design, tested at gigs.
 
-Alternative clip: video/2-intelligent-microfreak.mp4 (also copied into this repo).
+Clip: Intelligent MicroFreak (swapped in 8 Dec; the Intelligent Setup clip, video/5-intelligent-setup.mp4, was too intense here). A still of the Intelligent Setup is now the background of "Control is relational".
 :::
 
 ## Fast interleaving as a new interaction technique 
@@ -229,7 +229,7 @@ Spare images in img/: su-system-diagram.png, su-system.jpg, agentier-system.jpg,
 [7:00–7:30] Keep to 30 s. First-person, practice-based. 23,206 words, more than two hours of discussion, all on Zenodo.
 ::: -->
 
-## Control is relational
+## Control is relational {background-image="img/intelligent-setup-still.jpg" background-size="cover" background-opacity=0.4}
 
 - "Control" meant **stability** to one of us and **divergence** to the other
 - Over five performances our positions **swapped**
