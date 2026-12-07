@@ -15,6 +15,8 @@ title-slide-attributes:
   data-background-opacity: "0.5"
 ---
 
+## What is the boundary between performer and instrument? {background-video="video/9-coconstructing.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.4}
+
 <!--
 SPIKE v0 (6 Dec 2026). Tue 8 Dec, 11:00am, Papers 4, Seminar Room 460 (Bldg 51).
 20 minutes of talking: questions are a separate block at the end of the session.
@@ -46,8 +48,6 @@ Same sound. Two stories.
 
 TODO: decide whether to play the P4 sparse passage here (unmuted clip) or hold it for the "one texture, two readings" slide. Current background is the muted 9-coconstructing clip from the NIME deck.
 ::: -->
-
-## What is the boundary between performer and instrument? {background-video="video/9-coconstructing.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.4}
 
 Most AI music tools **fix the boundary in the interface**: a prompt box, a generate button, a footswitch [e.g., @livinglooper:shepardson2025]
 
@@ -252,7 +252,7 @@ Spare images in img/: su-system-diagram.png, su-system.jpg, agentier-system.jpg,
 [7:30–8:30] Results §1 of the paper.
 :::
 
-## Multiple readings of one texture {background-image="img/recording-p3-5.jpg" background-opacity=0.3}
+## Multiple readings of one texture {background-video="video/p4-sparse.mp4" background-size="cover" background-opacity=0.4}
 
 One one moment of sparse texture:
 
@@ -264,7 +264,7 @@ One one moment of sparse texture:
 :::notes
 [8:30–10:15] Centre of the talk. PLAY THE P4 SPARSE PASSAGE here (~45–60 s).
 
-TODO Charles: cut the clip from the P4 recording (Zenodo 10.5281/zenodo.19395011) into video/p4-sparse.mp4 and set it as this slide's background-video.
+Clip: P4 (19 Dec 2025, Take 2) 7:48–8:48, the "08:00" moment in Charles's reflection (RC L175) and D4 ~3:06–6:54. Loudest-to-quietest dip runs 7:50–8:45 (bottom at 8:10–8:40). Plays once WITH SOUND, 2 s fade out. Source: ~/Documents/ANU Research/2026 coconstructive apparatus media/20251219-coconstructed-take-2.mp4.
 :::
 
 ## Cultivating a co-agent means navigating agency
@@ -320,7 +320,7 @@ TODO Charles: add the further performances with dates and venues.
 Photo: practice session, 19 Nov 2026 (both setups visible).
 :::
 
-## {background-video="video/10-hyphae-0603-excerpt-3.mp4" background-size="cover" background-color="#000"}
+## Hyphae Excerpt {background-video="video/10-hyphae-0603-excerpt-3.mp4" background-size="cover" background-color="#000"}
 
 :::notes
 [13:00–14:30] Plays WITH SOUND, not looped: SMCClablive #2, 3 June 2026, 72 s excerpt (overhead, projected sun).
@@ -382,7 +382,12 @@ There's no shortage of frameworks for human-AI collaboration (in HCI), but I don
 - Working into a state, cultivating it, sensing the cut, steering it
 - I never stop playing: the AI is only heard through my playing
 
-So why would I lose my humanity because AI exists?
+### Design for navigability, not transparency
+
+- Build systems whose cut can be **felt and steered**
+- Stateful, worked into, no preset
+
+First-person musical practice is a way of knowing about human–AI collaboration that controlled studies cannot reach
 
 :::notes
 The one extra point (work in progress). Prompt-based AI asks for two skills, specifying and evaluating, and that is where the "anti-human" argument bites: the person stops making. Here the person never stops, and the model is trained on my own playing. Feedback instruments are the precedent for a scheme that demands a new musicality.
@@ -392,7 +397,7 @@ Scope it honestly: music has no correctness criterion, so unpredictability is a 
 Timing: this is a new slide in a 4:00 section. Fold the next slide into its last 30 s if short.
 :::
 
-## Design for navigability, not transparency
+<!-- ## Design for navigability, not transparency
 
 - Build systems whose cut can be **felt and steered**
 - Stateful, worked into, no preset
@@ -401,7 +406,7 @@ First-person musical practice is a way of knowing about human–AI collaboration
 
 :::notes
 [18:30–20:00] Design stance + research stance, then back to the opening: two people, the same sound, two stories. Not a failure of communication; it is the phenomenon.
-:::
+::: -->
 
 ## Thanks! {background-video="video/9-coconstructing.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=0.4}
 

@@ -152,7 +152,7 @@ $extensionColour: #9b59b6;
 		font-weight: 900;
 	}
 	// make headings on background image slides readable
-    &[data-background-image] {
+    &[data-background-image], &[data-background-video] {
         h1,h2,p {
             background-color: color.adjust($text-color, $alpha: -0.25);
             color: $background-color;
@@ -161,12 +161,31 @@ $extensionColour: #9b59b6;
         }
     }
 
-    &[data-background-image] {
+    &[data-background-image], &[data-background-video] {
         ul {
 	    background-color: color.adjust($text-color, $alpha: -0.25);
 	    color: $background-color;
 	    display: table;
 	}
+
+        // boxed blocks (e.g. the Thanks slide's questions) get one dark panel
+        // instead of a light box per paragraph and list
+        .questions, .activity {
+            background-color: color.adjust($background-color, $alpha: -0.25);
+            padding: 0.4em 0.8em;
+            p, ul {
+                background-color: transparent;
+                color: $text-color;
+                display: block;
+                padding: 0;
+            }
+        }
+
+        // images (e.g. QR codes) don't need a box behind them
+        p:has(> img:only-child) {
+            background-color: transparent;
+            padding: 0;
+        }
     }
 
 	// lists
