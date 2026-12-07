@@ -88,15 +88,9 @@ The candid slide, from Charles's comment on the previous slide. Goal: a richer n
 Could replace the roadmap sentence on the previous slide; costs ~30 s if kept as its own slide.
 :::
 
-## Intelligent musical instruments {background-image="img/soundout2026-7.jpg" background-opacity=0.4}
-
-instruments where an AI system **generates actions independently** of the musician's actions
-
-:::notes
-[1:30] Section 1, 4.5 minutes total. Everything here is compressed from the NIME 2026 "Opening the Design Space" talk.
-:::
-
 ## IMPSY: a platform for intelligent musical instruments
+
+**Intelligent musical instruments**: instruments where an AI system **generates actions independently** of the musician's actions
 
 :::::::::::::: {.columns}
 ::: {.column width="45%"}
@@ -117,6 +111,8 @@ instruments where an AI system **generates actions independently** of the musici
 ::::::::::::::
 
 :::notes
+[1:30] Section 1, 4.5 minutes total. Everything here is compressed from the NIME 2026 "Opening the Design Space" talk. (Section divider folded in here 8 Dec; its background, img/soundout2026-7.jpg, is spare.)
+
 [1:30–2:30] Definition + platform on one slide. Includes Continuator and Voyager; excludes mapping-only systems like Wekinator. Raspberry Pi, 15 USD on a Zero 2 W. Since June 2026 also an AUv3 app and a browser version, same model file.
 :::
 
@@ -176,40 +172,31 @@ It is in the configuration and the relationship.
 [4:45–6:00] The bridge from the design-space paper to the argument. In the NIME paper "didn't update the model" was a limitation; here it is the finding. The same file now runs on a Pi, an iPad and in a browser tab, so it can't be where the situated agency lives.
 :::
 
-## Make it an app! {background-video="video/7-impsy-ableton.mp4" background-video-loop="true" background-video-muted="true" background-size="cover" background-opacity=1}
-
-:::notes
-Brought in from the end of the Opening the Design Space deck. IMPSY on macOS next to Ableton Live. Spare still: img/impsy-app-ableton.png.
-:::
-
-## IMPSY AUv3 {background-video="video/6-impsy-auv3.mp4" background-video-loop="true" background-size="cover"}
-
-:::notes
-Also from the Opening deck. iOS and macOS, on the App Store since June 2026.
-:::
-
-## IMPSY in Chrome
+## Make it an app!
 
 :::::::::::::: {.columns}
-::: {.column width="62%"}
+::: {.column width="50%"}
+
+![](img/impsy-app-ableton.png)
+
+macOS and iOS app and AUv3 plugin
+
+:::
+::: {.column width="50%"}
 
 ![](img/impsy-web-chrome.png)
 
-:::
-::: {.column width="38%"}
-
-![](img/impsy-web-train.png)
-
-<https://charlesmartin.au/impsy-web/>
+In the browser: [charlesmartin.au/impsy-web](https://charlesmartin.au/impsy-web/)
 
 :::
 ::::::::::::::
 
 :::notes
-LIVE DEMO in Chrome: run a model, then train a new one in the browser.
-Charles: not doing a demo here today, but happy to show people after.
+Merged 8 Dec from three slides (macOS/Ableton video, AUv3 video, Chrome screenshots). IMPSY on macOS next to Ableton Live (left), IMPSY Web v0.2.0 in Chrome (right). App and AUv3 on the App Store since June 2026; the same model file runs on the Pi, the app and the browser.
 
-Screenshots are IMPSY Web v0.2.0, captured 6 Dec 2026 with the demo model running: a fallback if the demo fails. These three slides are extra to the 4:30 budgeted for this section.
+No live demo today; happy to show people after.
+
+Spare media if wanted back: video/7-impsy-ableton.mp4, video/6-impsy-auv3.mp4, img/impsy-web-train.png.
 :::
 
 ## A tale of two AIs: 溯 (Sù) and Agentier {background-image="img/recording-p3-5.jpg" background-opacity=0.4}
